@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+db.sqlite3
+*.log
+
+# Files unrelated to the Django app, kept out of this repo
+cowork_runs.csv
+cowork_runs.csv.bak
+cowork_runs.csv.pre-heritage5.bak
+cowork_runs.csv.pre70531.bak
+INSTRUCAO_TAREFA_AGENDADA.md

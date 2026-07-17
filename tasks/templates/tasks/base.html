@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Task Manager{% endblock %}</title>
+    <style>
+        body { font-family: -apple-system, Segoe UI, Arial, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 16px; color: #222; }
+        h1 { margin-bottom: 8px; }
+        a { color: #2563eb; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        table { width: 100%; border-collapse: collapse; margin-top: 16px; }
+        th, td { text-align: left; padding: 8px; border-bottom: 1px solid #e5e7eb; }
+        .status { display: inline-block; padding: 2px 8px; border-radius: 4px; font-size: 0.85em; background: #f1f5f9; }
+        .status-done { background: #dcfce7; }
+        .status-doing { background: #fef9c3; }
+        .actions { margin: 16px 0; }
+        .btn { display: inline-block; padding: 6px 14px; border-radius: 4px; background: #2563eb; color: #fff; text-decoration: none; }
+        .btn:hover { background: #1d4ed8; text-decoration: none; }
+        .btn-danger { background: #dc2626; }
+        .btn-danger:hover { background: #b91c1c; }
+        form p { margin: 12px 0; }
+        input[type=text], textarea, select { width: 100%; padding: 6px; box-sizing: border-box; }
+        .messages { list-style: none; padding: 0; }
+        .messages li { background: #dbeafe; padding: 8px; border-radius: 4px; margin-bottom: 8px; }
+    </style>
+</head>
+<body>
+    <p><a href="{% url 'tasks:list' %}">&larr; All Tasks</a></p>
+    {% block content %}{% endblock %}
+</body>
+</html>

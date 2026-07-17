@@ -1,0 +1,12 @@
+{% extends 'tasks/base.html' %}
+{% block title %}{{ task.title }}{% endblock %}
+{% block content %}
+    <h1>{{ task.title }}</h1>
+    <p><span class="status status-{{ task.status }}">{{ task.get_status_display }}</span></p>
+    <p>{{ task.description|default:"No description." }}</p>
+    <p><small>Created {{ task.created_at|date:"Y-m-d H:i" }} &middot; Updated {{ task.updated_at|date:"Y-m-d H:i" }}</small></p>
+    <div class="actions">
+        <a class="btn" href="{% url 'tasks:update' task.pk %}">Edit</a>
+        <a class="btn btn-danger" href="{% url 'tasks:delete' task.pk %}">Delete</a>
+    </div>
+{% endblock %}
